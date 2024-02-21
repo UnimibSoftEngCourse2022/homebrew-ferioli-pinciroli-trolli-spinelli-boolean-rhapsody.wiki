@@ -38,7 +38,4 @@ Si aprirà una finestra di dialogo che richiede l'inserimento di una valutazione
 <img src="https://github.com/UnimibSoftEngCourse2022/homebrew-ferioli-pinciroli-trolli-spinelli-boolean-rhapsody/assets/74925736/9bb7097a-989b-45de-9e3a-9c83fda0467d" width="30%"/>
 </p>
 
-![immagine]()
-
-
 
