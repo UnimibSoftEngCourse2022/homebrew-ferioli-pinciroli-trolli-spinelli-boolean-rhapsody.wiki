@@ -12,8 +12,8 @@ Nel momento in cui si cambia schermata, la birra terminata sarà poi ordinata in
 </p>
 
 Premendo su una specifica birra all'interno della cronologia sarà possibile visualizzarne i dettagli, che comprendono:
-- ingredienti utilizzati
-- attrezzi in uso (se la birra è in preparazione)
+- [[ingredienti|Gestione delle scorte ingredienti]] utilizzati
+- [[attrezzi|Gestione degli attrezzi]] in uso (se la birra è in preparazione)
 - nota generale
 - note di degustazione (se la preparazione è terminata)
 
