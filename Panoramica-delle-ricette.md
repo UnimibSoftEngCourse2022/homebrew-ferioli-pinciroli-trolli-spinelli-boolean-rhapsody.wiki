@@ -10,6 +10,6 @@ Di ciascuna ricetta viene visualizzato il nome per un rapido riconoscimento; ino
 <img src="https://github.com/UnimibSoftEngCourse2022/homebrew-ferioli-pinciroli-trolli-spinelli-boolean-rhapsody/assets/74925736/03030146-e5dc-4bc6-8331-8f4a780eb9b0" alt="preparazione birra dalla schermata ricette" width="30%"/> 
 </p>
 
-Per avere maggiori informazioni in merito ad una determinata ricetta basta premere sulla ricetta desiderata per passare alla schermata che ne riporta i dettagli.
+Per avere maggiori informazioni in merito ad una determinata ricetta basta premere sulla ricetta desiderata: si aprirà immediatamente la schermata che ne riporta i dettagli.
 
 Infine, per cancellare una ricetta (e tutte le birre ad essa associate) è sufficiente fare swipe verso sinistra su di essa.
