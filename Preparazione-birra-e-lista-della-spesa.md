@@ -1,4 +1,4 @@
-Per avviare la preparazione della birra è possibile premere sul pulsante di avvio (a forma di freccia verso sinistra) sulla ricetta desiderata; è possibile farlo direttamente dalla lista delle ricette oppure dalla schermata in cui vengono ricapitolati i dettagli di una ricetta.
+Per avviare la preparazione della [[birra|Panoramica delle birre e delle note]] è possibile premere sul pulsante di avvio (a forma di freccia verso sinistra) sulla ricetta desiderata; è possibile farlo direttamente dalla lista delle ricette oppure dalla schermata in cui vengono ricapitolati i dettagli di una ricetta.
 
 In entrambi i casi si aprirà una finestra di dialogo che richiede di inserire i litri che si desidera preparare; una volta inseriti, è sufficiente premere "Prepara" per visualizzare in una nuova schermata i dosaggi degli ingredienti in relazione ai litri che si desidera preparare.
 
