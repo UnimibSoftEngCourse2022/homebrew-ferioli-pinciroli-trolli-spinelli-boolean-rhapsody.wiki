@@ -1,6 +1,6 @@
 Al centro della barra di navigazione posta in basso è posto un pulsante a forma di lampadina; premendolo sarà possibile raggiungere la schermata relativa alla funzionalità chiave dell'applicazione: "cosa prepariamo oggi?".
 
-Questa funzionalità è stata pensata per aiutare i birrai a scegliere la loro prossima preparazione in base alle loro esigenze. La schermata consente di scegliere se si preferisce trovare una birra che prediliga la massima produzione di litri (con il minor consumo di risorse) oppure se si preferisce trovare una birra che consenta di consumare al massimo gli ingredienti a disposizione, al fine di evitare sprechi.
+Questa funzionalità è stata pensata per aiutare i birrai a scegliere la loro prossima [[preparazione|Preparazione birra e lista della spesa]] in base alle loro esigenze. La schermata consente di scegliere se si preferisce trovare una birra che prediliga la massima produzione di litri (con il minor consumo di risorse) oppure se si preferisce trovare una birra che consenta di consumare al massimo gli ingredienti a disposizione, al fine di evitare sprechi.
 
 Una volta premuto uno dei due pulsanti, l'applicazione consiglierà la birra più adatta al criterio scelto e all'attuale capacità produttiva (tenendo conto di attrezzi e ingredienti a disposizione).
 
