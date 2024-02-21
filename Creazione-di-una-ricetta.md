@@ -1,4 +1,4 @@
-A partire dalla schermata che permette di visualizzare la lista delle ricette è possibile creare una nuova ricetta da registrare nell'applicazione: per farlo è sufficiente premere sul pulsante + che si trova nell'angolo in basso a destra della schermata.
+A partire dalla schermata che permette di visualizzare la [[lista delle ricette|Panoramica delle ricette]] è possibile creare una nuova ricetta da registrare nell'applicazione: per farlo è sufficiente premere sul pulsante + che si trova nell'angolo in basso a destra della schermata.
 
 A questo punto si aprirà una nuova schermata che permette l'inserimento dei dati relativi alla nuova ricetta, in particolare è possibile specificare:
 - nome della ricetta
