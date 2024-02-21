@@ -22,5 +22,3 @@ All'interno di questa schermata sarà possibile modificare la ricetta premendo s
 <img src="https://github.com/UnimibSoftEngCourse2022/homebrew-ferioli-pinciroli-trolli-spinelli-boolean-rhapsody/assets/74925736/0b0c7d96-44d4-45de-b1c5-0db59b5b92a2" alt="preparazione birra dalla schermata ricette" width="30%"/>
 <img src="https://github.com/UnimibSoftEngCourse2022/homebrew-ferioli-pinciroli-trolli-spinelli-boolean-rhapsody/assets/74925736/59f1b33c-dd95-4c4a-9d54-21729a7e95c5" alt="preparazione birra dalla schermata ricette" width="30%"/>
 </p>
-
-Infine, per poter cancellare una ricetta (e tutte le birre ad essa associate) è sufficiente fare swipe verso sinistra su di essa nella lista delle ricette.
