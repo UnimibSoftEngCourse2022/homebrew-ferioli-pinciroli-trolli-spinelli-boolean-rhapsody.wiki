@@ -6,7 +6,7 @@ Ciascun attrezzo ha un nome che consente di distinguerlo dagli altri, una propri
 
 Per eliminare l'attrezzo invece è sufficiente premere sul bottone a forma di cestino.
 
-**NOTA**: non è possibile modificare o eliminare un attrezzo attualmente in uso per la [[preparazione|Preparazione birra e lista della spesa]] di una birra.
+**NOTA**: non è possibile modificare o eliminare un attrezzo attualmente in uso per la [[preparazione|Preparazione birra e lista della spesa]] di una [[birra|Panoramica delle birre e delle note]].
 
 <p align="center">
 <img src="https://github.com/UnimibSoftEngCourse2022/homebrew-ferioli-pinciroli-trolli-spinelli-boolean-rhapsody/assets/74925736/d10e9c0d-3b4d-4695-ba2c-6ecca912eb09" width="30%"/>
